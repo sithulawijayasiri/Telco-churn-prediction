@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments (contain Lib/, Scripts/, site-packages/)
+venv/
+.venv/
+env/
+
+# PyCharm / VS Code settings
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
