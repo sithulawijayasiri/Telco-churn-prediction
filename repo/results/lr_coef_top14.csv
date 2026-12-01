@@ -1,0 +1,15 @@
+,0
+num__tenure,-0.7414132778786373
+cat__PhoneService_Yes,-0.7218702294169431
+cat__Contract_Two year,-0.7202242687640416
+cat__OnlineSecurity_Yes,-0.41162850299537174
+cat__tenure_group_13-24,-0.4028083595654601
+cat__TechSupport_Yes,-0.38108184211179863
+cat__tenure_group_25-48,-0.30772681475535446
+cat__OnlineBackup_No,0.10360031963080818
+cat__SeniorCitizen_Yes,0.11335706349211733
+cat__InternetService_Fiber optic,0.13431192730034425
+cat__PaperlessBilling_Yes,0.295663719139902
+cat__PaymentMethod_Electronic check,0.32498610574820563
+cat__Contract_Month-to-month,0.7019091935699332
+num__MonthlyCharges,0.8052963508111143
