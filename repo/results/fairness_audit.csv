@@ -1,0 +1,7 @@
+Attribute,Group,n,Flag rate,TPR (recall),FPR,Precision
+gender,Female,687,0.361,0.736,0.215,0.573
+gender,Male,722,0.371,0.785,0.233,0.53
+SeniorCitizen,No,1187,0.32,0.725,0.198,0.526
+SeniorCitizen,Yes,222,0.613,0.857,0.419,0.618
+Partner,No,736,0.499,0.827,0.332,0.559
+Partner,Yes,673,0.221,0.627,0.128,0.53
