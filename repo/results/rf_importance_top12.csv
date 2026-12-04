@@ -1,0 +1,13 @@
+,0
+cat__Contract_Month-to-month,0.1470586270071404
+num__tenure,0.09723330167128588
+cat__Contract_Two year,0.06520563646075019
+num__TotalCharges,0.06499617406772523
+cat__OnlineSecurity_No,0.059567673020224386
+cat__TechSupport_No,0.0589980995993924
+cat__InternetService_Fiber optic,0.047703395621200545
+num__MonthlyCharges,0.04748157495618129
+cat__tenure_group_0-12,0.047327148765245304
+cat__PaymentMethod_Electronic check,0.0358264062990441
+cat__tenure_group_49-72,0.028376177961339535
+cat__InternetService_DSL,0.023350032214429346
